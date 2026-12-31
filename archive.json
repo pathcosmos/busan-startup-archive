@@ -1506,6 +1506,12 @@
       "new_count": 0,
       "ongoing_count": 29,
       "expired_count": 4
+    },
+    {
+      "date": "2027-01-01",
+      "new_count": 1,
+      "ongoing_count": 27,
+      "expired_count": 2
     }
   ],
   "title": "🚀 부산창업 서비스"
